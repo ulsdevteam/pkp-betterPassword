@@ -34,7 +34,7 @@
 		{if $betterPasswordBlocklistFiles}
 		{fbvFormSection title="plugins.generic.betterPassword.manager.settings.betterPasswordExistingBlocklist"}
 			{foreach from=$betterPasswordBlocklistFiles key="betterPasswordFile" item="betterPasswordSettingValue"}
-				<p>{$betterPasswordFile} {include file="linkAction/linkAction.tpl" action=$betterPasswordSettingValue}</p>
+				<p>{$betterPasswordFile|escape} {include file="linkAction/linkAction.tpl" action=$betterPasswordSettingValue}</p>
 			{/foreach}
 		{/fbvFormSection}
 		{/if}
