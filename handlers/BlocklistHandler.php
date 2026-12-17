@@ -23,6 +23,8 @@ use PKP\core\PKPApplication;
 use PKP\core\PKPRequest;
 use PKP\file\PrivateFileManager;
 use PKP\plugins\PluginRegistry;
+use PKP\security\authorization\ContextAccessPolicy;
+use PKP\security\Role;
 
 class BlocklistHandler extends Handler
 {
@@ -31,6 +33,27 @@ class BlocklistHandler extends Handler
 
     /** @var BetterPasswordPlugin */
     private $_plugin;
+
+    /**
+     * Constructor.
+     */
+    public function __construct()
+    {
+        parent::__construct();
+        $this->addRoleAssignment(
+            [Role::ROLE_ID_SITE_ADMIN],
+            ['uploadBlocklist', 'deleteBlocklist']
+        );
+    }
+
+    /**
+     * @copydoc PKPHandler::authorize()
+     */
+    public function authorize($request, &$args, $roleAssignments)
+    {
+        $this->addPolicy(new ContextAccessPolicy($request, $roleAssignments));
+        return parent::authorize($request, $args, $roleAssignments);
+    }
 
     /**
      * @copydoc PKPHandler::initialize()
@@ -85,6 +108,9 @@ class BlocklistHandler extends Handler
      */
     public function deleteBlocklist(array $args, PKPRequest $request): JSONMessage
     {
+        if (!$request->isPost() || !$request->checkCSRF()) {
+            return new JSONMessage(false, __('plugins.generic.betterPassword.manager.settings.betterPasswordDeleteFail'));
+        }
         $hash = $args['file'] ?? null;
         $path = $this->_getSavePath(preg_replace('/\W/', '', $hash));
         if ($this->_privateFileManager->fileExists($path) && !$this->_privateFileManager->deleteByPath($path)) {
