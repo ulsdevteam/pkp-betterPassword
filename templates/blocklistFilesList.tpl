@@ -12,7 +12,7 @@
     <div id="blocklistFilesSection">
         {foreach from=$betterPasswordBlocklistFiles key="betterPasswordFile" item="betterPasswordSettingValue"}
         <p>
-            {$betterPasswordFile} {include file="linkAction/linkAction.tpl" action=$betterPasswordSettingValue}
+            {$betterPasswordFile|escape} {include file="linkAction/linkAction.tpl" action=$betterPasswordSettingValue}
         </p>
         {/foreach}
     </div>
