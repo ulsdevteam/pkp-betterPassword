@@ -1,0 +1,199 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-01-01T22:56:38-07:00\n"
+"PO-Revision-Date: 2021-01-01T22:56:38-07:00\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "plugins.generic.betterPassword.displayName"
+msgstr "پێوەکراوی وشەی نهێنیی باشتر"
+
+msgid "plugins.generic.betterPassword.description"
+msgstr "پێداویستیی زیادەی وشەی نهێنی لە نەرمەکاڵای PKP چالاک بکە.  ڕێگە بە جێبەجێکردنی ڕاسپاردەکانی NIST دەدات."
+
+msgid "plugins.generic.betterPassword.validation.betterPasswordCheckAlpha"
+msgstr "وشەی نهێنییەکەت پێویستی بە پیتێکی ئەلفابێیە."
+
+msgid "plugins.generic.betterPassword.validation.betterPasswordCheckUppercase"
+msgstr "وشەی نهێنییەکەت پێویستی بە پیتێکی گەورەیە."
+
+msgid "plugins.generic.betterPassword.validation.betterPasswordCheckLowercase"
+msgstr "وشەی نهێنییەکەت پێویستی بە پیتێکی بچووکە."
+
+msgid "plugins.generic.betterPassword.validation.betterPasswordCheckNumber"
+msgstr "وشەی نهێنییەکەت پێویستی بە ژمارەیەکە."
+
+msgid "plugins.generic.betterPassword.validation.betterPasswordCheckSpecial"
+msgstr "وشەی نهێنییەکەت پێویستی بە هێمایەکی نا-ئەلفابێ-ژمارەییە."
+
+msgid "plugins.generic.betterPassword.validation.betterPasswordCheckBlocklist"
+msgstr "وشەی نهێنییەکەت لە لیستی بلۆککراوی وشە نهێنییە خراپە ناسراوەکاندا دۆزرایەوە."
+
+msgid "plugins.generic.betterPassword.validation.betterPasswordLocked"
+msgstr "هەژمارەکەت بەهۆی هەوڵی هەڵەی وشەی نهێنییەوە بە کاتی داخرا."
+
+msgid ""
+"plugins.generic.betterPassword.validation.betterPasswordUnexpectedError"
+msgstr "ئێستا ناتوانرێت وشەی نهێنییەکەت بگۆڕدرێت.  تکایە دواتر دووبارە هەوڵ بدەرەوە."
+
+msgid "plugins.generic.betterPassword.validation.betterPasswordPasswordReused"
+msgstr "ناتوانیت ئەم وشە نهێنییە دووبارە بەکاربهێنیتەوە، تکایە یەکێکی تر هەڵبژێرە."
+
+msgid "plugins.generic.betterPassword.manager.settings"
+msgstr "ڕێکخستنەکان"
+
+msgid ""
+"plugins.generic.betterPassword.manager.settings.betterPasswordUploadFail"
+msgstr "بارکردنی پەڕگە سەرکەوتوو نەبوو"
+
+msgid ""
+"plugins.generic.betterPassword.manager.settings.betterPasswordDeleteFail"
+msgstr "سڕینەوەی پەڕگە سەرکەوتوو نەبوو"
+
+msgid "plugins.generic.betterPassword.manager.betterPasswordSettings"
+msgstr "ڕێکخستنەکانی وشەی نهێنیی باشتر"
+
+msgid "plugins.generic.betterPassword.manager.settings.description"
+msgstr "<p>بە چالاککردنی ئەم پێوەکراوە، وشە نهێنییەکانی بەکارهێنەران بە پێوەری زیادە پشکنین دەکرێن بۆ دڵنیابوون لە هەڵبژاردنی وشەی نهێنیی باشتر.  NIST ڕاسپاردە دەکات کە وشە نهێنییەکان بەرامبەر لیستێکی بلۆککراو پشکنین بکرێن و دوای چەند هەوڵێکی هەڵەی دووبارە، هەژمار بە کاتی دابخرێت.  مەرجەکانی ئاڵۆزی، لەوانە جۆرە دیاریکراوەکانی پیت و ژمارە، بەردەستن بەڵام بەهۆی ئەزموونی بەکارهێنەرەوە ڕاسپاردە ناکرێن.</p>"
+
+msgid ""
+"plugins.generic.betterPassword.manager.settings.betterPasswordCheckTitle"
+msgstr "پێداویستییەکانی وشەی نهێنی"
+
+msgid ""
+"plugins.generic.betterPassword.manager.settings.betterPasswordBlocklist"
+msgstr "پەڕگەی لیستی بلۆککراو باربکە"
+
+msgid ""
+"plugins.generic.betterPassword.manager.settings.betterPasswordExistingBlocklist"
+msgstr "لیستە بلۆککراوە بارکراوەکان"
+
+msgid ""
+"plugins.generic.betterPassword.manager.settings.betterPasswordCheckAlpha"
+msgstr "پیتێکی ئەلفابێ پێویست بێت."
+
+msgid ""
+"plugins.generic.betterPassword.manager.settings.betterPasswordCheckUppercase"
+msgstr "پیتێکی گەورە پێویست بێت."
+
+msgid ""
+"plugins.generic.betterPassword.manager.settings.betterPasswordCheckLowercase"
+msgstr "پیتێکی بچووک پێویست بێت."
+
+msgid ""
+"plugins.generic.betterPassword.manager.settings.betterPasswordCheckNumber"
+msgstr "ژمارەیەک پێویست بێت."
+
+msgid ""
+"plugins.generic.betterPassword.manager.settings.betterPasswordCheckSpecial"
+msgstr "هێمایەکی نا-ئەلفابێ-ژمارەیی پێویست بێت."
+
+msgid ""
+"plugins.generic.betterPassword.manager.settings.betterPasswordCheckBlacklist"
+msgstr "هەر وشەیەکی نهێنی کە بەکارهێنەر داوای دەکات، بەرامبەر لیستێکی بلۆککراوی وشە نهێنییە خراپە ناسراوەکان پشکنین بکە."
+
+msgid ""
+"plugins.generic.betterPassword.manager.settings.betterPasswordLockTitle"
+msgstr "داخستنی کاتیی هەژمار"
+
+msgid ""
+"plugins.generic.betterPassword.manager.settings.betterPasswordLockTries"
+msgstr "ژمارەی هەوڵە هەڵەکانی چوونەژوورەوە کە دوای ئەوە هەژمار دادەخرێت."
+
+msgid ""
+"plugins.generic.betterPassword.manager.settings.betterPasswordLockExpires"
+msgstr "ژمارەی چرکەکان پێش لەبیرکردنی هەوڵە هەڵەکانی چوونەژوورەوە."
+
+msgid ""
+"plugins.generic.betterPassword.manager.settings.betterPasswordLockSeconds"
+msgstr "ژمارەی چرکەکان بۆ داخستنی هەژمار دوای هەوڵی هەڵەی زۆری چوونەژوورەوە."
+
+msgid ""
+"plugins.generic.betterPassword.manager.settings.betterPasswordLockRequired"
+msgstr "ئەگەر هەر ڕێکخستنێکی داخستنی کاتیی هەژمار بنووسرێت، هەموو ڕێکخستنەکانی داخستنی کاتیی هەژمار پێویستن."
+
+msgid ""
+"plugins.generic.betterPassword.manager.settings.betterPasswordLockTriesNumberRequired"
+msgstr "ژمارەی هەوڵە هەڵەکانی چوونەژوورەوە کە دوای ئەوە هەژمار دادەخرێت دەبێت ژمارە بێت."
+
+msgid ""
+"plugins.generic.betterPassword.manager.settings.betterPasswordLockExpiresNumberRequired"
+msgstr "ژمارەی چرکەکان پێش لەبیرکردنی هەوڵە هەڵەکانی چوونەژوورەوە دەبێت ژمارە بێت."
+
+msgid ""
+"plugins.generic.betterPassword.manager.settings.betterPasswordLockSecondsNumberRequired"
+msgstr "ژمارەی چرکەکان بۆ داخستنی هەژمار دوای هەوڵی هەڵەی زۆری چوونەژوورەوە دەبێت ژمارە بێت."
+
+msgid ""
+"plugins.generic.betterPassword.manager.settings.betterPasswordInvalidationTitle"
+msgstr "بەسەرچوونی وشەی نهێنی"
+
+msgid ""
+"plugins.generic.betterPassword.manager.settings.betterPasswordInvalidationDays"
+msgstr "ژمارەی ڕۆژەکان پێش بەسەرچوونی وشە نهێنییەکان."
+
+msgid ""
+"plugins.generic.betterPassword.manager.settings.betterPasswordInvalidationMininumWarningDays"
+msgstr "ژمارەی ڕۆژەکان، پێش بەسەرچوون، بۆ دەستپێکردنی ئاگادارکردنەوەی ڕۆژانەی بەکارهێنەر دەربارەی بەسەرچوونی وشەی نهێنی."
+
+msgid ""
+"plugins.generic.betterPassword.manager.settings.betterPasswordInvalidationPasswords"
+msgstr "ژمارەی دوایین وشە نهێنییەکان کە دەبێت دووبارە بەکارهێنانەوەیان قەدەغە بکرێت."
+
+msgid ""
+"plugins.generic.betterPassword.manager.settings.betterPasswordInvalidationDaysNumberRequired"
+msgstr "ژمارەی ڕۆژەکان پێش بەسەرچوونی وشە نهێنییەکان دەبێت ژمارە بێت."
+
+msgid ""
+"plugins.generic.betterPassword.manager.settings.betterPasswordInvalidationPasswordsNumberRequired"
+msgstr "ژمارەی دوایین وشە نهێنییەکان کە دەبێت دووبارە بەکارهێنانەوەیان قەدەغە بکرێت دەبێت ژمارە بێت."
+
+msgid ""
+"plugins.generic.betterPassword.manager.settings.betterPasswordInvalidationMininumWarningDaysNumberRequired"
+msgstr "ژمارەی ڕۆژەکان، پێش بەسەرچوون، بۆ دەستپێکردنی ئاگادارکردنەوەی ڕۆژانەی بەکارهێنەر دەربارەی بەسەرچوونی وشەی نهێنی دەبێت ژمارە بێت."
+
+msgid "plugins.generic.betterPassword.message.yourPasswordWillExpire"
+msgstr "وشەی نهێنییەکەت لە ماوەی {$days} ڕۆژدا بەسەردەچێت."
+
+msgid "plugins.generic.betterPassword.actions.deleteBlocklist"
+msgstr "سڕینەوەی لیستی بلۆککراوی هەبوو"
+
+msgid "plugins.generic.betterPassword.actions.deleteBlocklistCheck"
+msgstr "دڵنیایت کە دەتەوێت بیسڕیتەوە؟"
+
+msgid "plugins.generic.betterPassword.validation.requirementsNotMet"
+msgstr "وشەی نهێنیت ئەم مەرجانە جێبەجێ ناکات:\n{$requirements}"
+
+msgid "plugins.generic.betterPassword.description.requirementsHeading"
+msgstr "پێداویستییەکانی وشەی نهێنی:"
+
+msgid "plugins.generic.betterPassword.requirement.length"
+msgstr "لانیکەم {$length} پیت بێت"
+
+msgid "plugins.generic.betterPassword.requirement.alpha"
+msgstr "پیتێکی ئەلفابێ لەخۆبگرێت"
+
+msgid "plugins.generic.betterPassword.requirement.uppercase"
+msgstr "پیتێکی گەورە لەخۆبگرێت"
+
+msgid "plugins.generic.betterPassword.requirement.lowercase"
+msgstr "پیتێکی بچووک لەخۆبگرێت"
+
+msgid "plugins.generic.betterPassword.requirement.number"
+msgstr "ژمارەیەک لەخۆبگرێت"
+
+msgid "plugins.generic.betterPassword.requirement.special"
+msgstr "هێمایەکی نا-ئەلفابێ-ژمارەیی لەخۆبگرێت"
+
+msgid "plugins.generic.betterPassword.requirement.blocklist"
+msgstr "وشەیەکی نهێنی باو یان زانراوی دزراو نەبێت"
+
+msgid "plugins.generic.betterPassword.requirement.noReuse"
+msgstr "لەگەڵ هیچ کام لە {$count} وشە نهێنییە کۆنەکانت یەکسان نەبێت"

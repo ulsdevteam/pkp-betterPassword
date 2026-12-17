@@ -53,6 +53,10 @@ class LimitReuse
         Hook::add('loginchangepasswordform::Constructor', [$this, 'passwordChangeValidation']);
         Hook::add('changepasswordform::Constructor', [$this, 'passwordChangeValidation']);
         Hook::add('resetpasswordform::Constructor', [$this, 'passwordChangeValidation']);
+        // Deliberately not hooked into userdetailsform: reuse limits apply to
+        // passwords a user picks for themselves, and checking an admin-entered
+        // password against the history would let the admin probe the user's
+        // past passwords.
     }
 
     /**
@@ -105,16 +109,15 @@ class LimitReuse
      */
     public function passwordCompare($password, $form)
     {
+        $user = null;
         $formClassName = get_class($form);
         switch ($formClassName) {
-            case $formClassName === 'PKP\user\form\ResetPasswordForm':
+            case 'PKP\user\form\ResetPasswordForm':
+            case 'PKP\user\form\ChangePasswordForm':
                 $user = $form->getUser();
                 break;
-            case $formClassName === 'PKP\user\form\LoginChangePasswordForm':
+            case 'PKP\user\form\LoginChangePasswordForm':
                 $user = Repo::user()->getByUsername($form->getData('username'));
-                break;
-            case $formClassName === 'PKP\user\form\ChangePasswordForm':
-                $user = $form->getUser();
                 break;
         }
 

@@ -99,7 +99,7 @@ msgid "plugins.generic.betterPassword.manager.settings.betterPasswordLockTries"
 msgstr "Bir hesabı kilitlemek için yapılan hatalı giriş denemelerinin sayısı."
 
 msgid "plugins.generic.betterPassword.manager.settings.betterPasswordLockExpires"
-msgstr "Kötü oturum açma girişimlerini unutmadan önceki saniye sayısı.
+msgstr "Kötü oturum açma girişimlerini unutmadan önceki saniye sayısı."
 
 msgid "plugins.generic.betterPassword.manager.settings.betterPasswordLockSeconds"
 msgstr "Aşırı hatalı giriş denemelerinden sonra bir hesabı kilitlemek için geçen saniye sayısı."
@@ -145,3 +145,33 @@ msgstr "Mevcut Engellenenler Listesini Sil"
 
 msgid "plugins.generic.betterPassword.actions.deleteBlocklistCheck"
 msgstr "Silmek istediğinden emin misin?"
+
+msgid "plugins.generic.betterPassword.validation.requirementsNotMet"
+msgstr "Şifreniz aşağıdaki gereksinimleri karşılamıyor:\n{$requirements}"
+
+msgid "plugins.generic.betterPassword.description.requirementsHeading"
+msgstr "Şifre gereksinimleri:"
+
+msgid "plugins.generic.betterPassword.requirement.length"
+msgstr "en az {$length} karakter uzunluğunda olmalı"
+
+msgid "plugins.generic.betterPassword.requirement.alpha"
+msgstr "alfabetik bir karakter içermeli"
+
+msgid "plugins.generic.betterPassword.requirement.uppercase"
+msgstr "büyük harfli bir karakter içermeli"
+
+msgid "plugins.generic.betterPassword.requirement.lowercase"
+msgstr "küçük harfli bir karakter içermeli"
+
+msgid "plugins.generic.betterPassword.requirement.number"
+msgstr "sayısal bir karakter içermeli"
+
+msgid "plugins.generic.betterPassword.requirement.special"
+msgstr "alfasayısal olmayan bir karakter içermeli"
+
+msgid "plugins.generic.betterPassword.requirement.blocklist"
+msgstr "yaygın olarak kullanılan veya ele geçirildiği bilinen bir şifre olmamalı"
+
+msgid "plugins.generic.betterPassword.requirement.noReuse"
+msgstr "son {$count} şifrenizden herhangi biriyle aynı olmamalı"
