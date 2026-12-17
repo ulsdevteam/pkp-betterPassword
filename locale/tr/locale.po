@@ -99,7 +99,7 @@ msgid "plugins.generic.betterPassword.manager.settings.betterPasswordLockTries"
 msgstr "Bir hesabı kilitlemek için yapılan hatalı giriş denemelerinin sayısı."
 
 msgid "plugins.generic.betterPassword.manager.settings.betterPasswordLockExpires"
-msgstr "Kötü oturum açma girişimlerini unutmadan önceki saniye sayısı.
+msgstr "Kötü oturum açma girişimlerini unutmadan önceki saniye sayısı."
 
 msgid "plugins.generic.betterPassword.manager.settings.betterPasswordLockSeconds"
 msgstr "Aşırı hatalı giriş denemelerinden sonra bir hesabı kilitlemek için geçen saniye sayısı."
@@ -146,32 +146,32 @@ msgstr "Mevcut Engellenenler Listesini Sil"
 msgid "plugins.generic.betterPassword.actions.deleteBlocklistCheck"
 msgstr "Silmek istediğinden emin misin?"
 
-msgid "plugins.generic.betterPassword.validation.betterPasswordUnexpectedError"
-msgstr "Şifreniz şu anda değiştirilemedi. Lütfen daha sonra tekrar deneyiniz."
+msgid "plugins.generic.betterPassword.validation.requirementsNotMet"
+msgstr "Şifreniz aşağıdaki gereksinimleri karşılamıyor:\n{$requirements}"
 
-msgid "plugins.generic.betterPassword.validation.betterPasswordPasswordReused"
-msgstr "Bu şifreyi tekrar kullanamazsınız, lütfen başka bir şifre belirleyin."
+msgid "plugins.generic.betterPassword.description.requirementsHeading"
+msgstr "Şifre gereksinimleri:"
 
-msgid "plugins.generic.betterPassword.manager.settings"
-msgstr "Ayarlar"
+msgid "plugins.generic.betterPassword.requirement.length"
+msgstr "en az {$length} karakter uzunluğunda olmalı"
 
-msgid "plugins.generic.betterPassword.manager.settings.betterPasswordUploadFail"
-msgstr "Dosya yüklenemedi"
+msgid "plugins.generic.betterPassword.requirement.alpha"
+msgstr "alfabetik bir karakter içermeli"
 
-msgid "plugins.generic.betterPassword.manager.settings.betterPasswordDeleteFail"
-msgstr "Dosya silinemedi"
+msgid "plugins.generic.betterPassword.requirement.uppercase"
+msgstr "büyük harfli bir karakter içermeli"
 
-msgid "plugins.generic.betterPassword.manager.betterPasswordSettings"
-msgstr "Daha İyi Şifre Ayarları"
+msgid "plugins.generic.betterPassword.requirement.lowercase"
+msgstr "küçük harfli bir karakter içermeli"
 
-msgid "plugins.generic.betterPassword.manager.settings.description"
-msgstr "<p>Bu eklenti etkinleştirildiğinde, daha iyi şifre seçimi sağlamak için kullanıcı şifreleri ek kriterlere göre kontrol edilecektir. NIST, şifreleri bir engellenenler listesine göre kontrol etmenizi ve tekrarlanan şifre hatalarından sonra geçici hesap kilitlemeyi kullanmanızı önerir. Belirli alfasayısal karakter türleri de dahil olmak üzere karmaşıklık gereksinimleri mevcuttur ancak UX nedenleriyle önerilmez.</p>"
+msgid "plugins.generic.betterPassword.requirement.number"
+msgstr "sayısal bir karakter içermeli"
 
-msgid "plugins.generic.betterPassword.manager.settings.betterPasswordCheckTitle"
-msgstr "Parola gereksinimleri"
+msgid "plugins.generic.betterPassword.requirement.special"
+msgstr "alfasayısal olmayan bir karakter içermeli"
 
-msgid "plugins.generic.betterPassword.manager.settings.betterPasswordBlocklist"
-msgstr "Engellenenler listesi dosyasını yükleyin"
+msgid "plugins.generic.betterPassword.requirement.blocklist"
+msgstr "yaygın olarak kullanılan veya ele geçirildiği bilinen bir şifre olmamalı"
 
-msgid "plugins.generic.betterPassword.manager.settings.betterPasswordExistingBlocklist"
-msgstr "Yüklenen Engellenenler Listesi"
+msgid "plugins.generic.betterPassword.requirement.noReuse"
+msgstr "son {$count} şifrenizden herhangi biriyle aynı olmamalı"

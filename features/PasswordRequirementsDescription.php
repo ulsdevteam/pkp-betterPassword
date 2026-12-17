@@ -33,6 +33,9 @@ class PasswordRequirementsDescription
     /** @var bool Whether the Smarty output filter has been registered this request. */
     private $_filterRegistered = false;
 
+    /** @var bool Whether the form being rendered is the admin add/edit user form. */
+    private $_isUserDetailsForm = false;
+
     public function __construct(BetterPasswordPlugin $plugin)
     {
         $this->_plugin = $plugin;
@@ -55,6 +58,7 @@ class PasswordRequirementsDescription
      */
     public function registerOutputFilter(string $hookName, array $args): bool
     {
+        $this->_isUserDetailsForm = $hookName === 'userdetailsform::display';
         if ($this->_filterRegistered) {
             return false;
         }
@@ -217,8 +221,9 @@ class PasswordRequirementsDescription
             $items[] = __('plugins.generic.betterPassword.requirement.blocklist');
         }
 
+        // LimitReuse doesn't apply to admin-set passwords (UserDetailsForm).
         $reuseCount = (int) $this->_plugin->getSetting($contextSite, 'betterPasswordInvalidationPasswords');
-        if ($reuseCount > 0) {
+        if ($reuseCount > 0 && !$this->_isUserDetailsForm) {
             $items[] = __('plugins.generic.betterPassword.requirement.noReuse', ['count' => $reuseCount]);
         }
 

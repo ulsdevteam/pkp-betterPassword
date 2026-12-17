@@ -143,8 +143,7 @@ msgstr ""
 
 msgid ""
 "plugins.generic.betterPassword.manager.settings.betterPasswordLockExpiresNumberRequired"
-msgstr ""
-"Number of seconds before forgetting bad login attempts must be numeric."
+msgstr "Sekuntien määrän ennen huonojen kirjautumisyritysten unohtamista on oltava numeerinen."
 
 msgid ""
 "plugins.generic.betterPassword.manager.settings.betterPasswordLockSecondsNumberRequired"
